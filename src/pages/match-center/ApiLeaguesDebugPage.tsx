@@ -1,3 +1,4 @@
+import { API_BASE_URL } from "../../config/api";
 import { useEffect, useState } from "react";
 
 export default function ApiLeaguesDebugPage() {
@@ -5,14 +6,8 @@ export default function ApiLeaguesDebugPage() {
 
   useEffect(() => {
     async function load() {
-      const res = await fetch(
-        "https://v1.rugby.api-sports.io/leagues",
-        {
-          headers: {
-            "x-apisports-key": "98844306cf41e6b4f567f722527415a2",
-          },
-        }
-      );
+      // Goes through the RAZ backend proxy: no API key in the browser.
+      const res = await fetch(`${API_BASE_URL}/api/apisports/leagues`);
 
       const json = await res.json();
 
