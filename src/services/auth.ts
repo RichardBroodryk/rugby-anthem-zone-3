@@ -182,6 +182,14 @@ export const getUserTier = async (): Promise<SubscriptionTier> => {
 
       console.warn("Subscription fetch failed:", message);
 
+      // The backend rejected the token or does not know the user:
+      // never fall back to a locally stored "active" flag here,
+      // otherwise anyone could fake access in their own browser.
+      if (res.status === 401 || res.status === 403 || res.status === 404) {
+        saveTierToLocal("inactive");
+        return "inactive";
+      }
+
       // Important:
       // login may already have succeeded and token may be valid.
       // We keep the locally stored tier from login payload rather than

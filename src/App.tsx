@@ -3,12 +3,14 @@ import {
   Routes,
   Route,
   Navigate,
+  Outlet,
 } from "react-router-dom";
 import { useEffect } from "react";
 import type { ReactNode } from "react";
 
 import ScrollToTop from "./utils/ScrollToTop";
 import { getToken } from "./services/auth";
+import RequireTier from "./guards/RequireTier";
 
 /* ================= SPLASH / ONBOARDING ================= */
 import SplashPage from "./pages/SplashPage";
@@ -231,13 +233,24 @@ export default function App() {
             </RequireAuth>
           }
         >
-          {/* HOME */}
-          <Route path="/home" element={<HomePage />} />
-
           {/* ACCOUNT */}
           <Route path="/profile" element={<ProfilePage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/account/settings" element={<AccountSettingsPage />} />
+
+          {/* ================= PAID CONTENT =================
+              Everything below requires a paid (active) account,
+              confirmed by the backend — not just a login. */}
+          <Route
+            element={
+              <RequireTier>
+                <Outlet />
+              </RequireTier>
+            }
+          >
+          {/* HOME */}
+          <Route path="/home" element={<HomePage />} />
+
 
           {/* ANTHEMS */}
           <Route path="/anthems" element={<NationalAnthemsDirectory />} />
@@ -494,6 +507,7 @@ export default function App() {
               <Route path="/test-table" element={<LeagueTableTestPage />} />
             </>
           )}
+          </Route>
         </Route>
 
         <Route path="*" element={<Navigate to="/" replace />} />

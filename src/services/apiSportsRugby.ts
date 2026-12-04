@@ -3,22 +3,12 @@
 // PHASE 5 — LIVE ENGINE HARDENED
 // --------------------------------------------------
 
-const BASE_URL =
-  process.env.REACT_APP_API_BASE ||
-  "https://v1.rugby.api-sports.io";
+import { API_BASE_URL } from "../config/api";
 
-const API_KEY =
-  process.env.REACT_APP_API_SPORTS_KEY || "";
-
-/* ==================================================
-   VALIDATION
-   ================================================== */
-
-if (!API_KEY) {
-  console.warn(
-    "⚠️ REACT_APP_API_SPORTS_KEY missing"
-  );
-}
+// Requests go through the RAZ backend, which adds the
+// API-Sports key server-side. The key is never in the
+// browser bundle.
+const BASE_URL = `${API_BASE_URL}/api/apisports`;
 
 /* ==================================================
    REQUEST TIMEOUT
@@ -71,11 +61,6 @@ async function apiSportsFetch(
         `${BASE_URL}/${endpoint}`,
         {
           method: "GET",
-
-          headers: {
-            "x-apisports-key":
-              API_KEY,
-          },
         }
       );
 
@@ -128,8 +113,7 @@ export async function fetchRugbyLeagues() {
 
 export async function fetchFixturesByLeague(
   leagueId: number,
-  season: number = 2026,
-  cacheBust?: number
+  season: number = 2026
 ) {
   console.log(
     "🏉 FETCHING LEAGUE:",
@@ -144,7 +128,7 @@ export async function fetchFixturesByLeague(
 
   let data =
   await apiSportsFetch(
-    `games?league=${leagueId}&season=${season}&_=${cacheBust || Date.now()}`
+    `games?league=${leagueId}&season=${season}`
   );
 
   if (
@@ -169,7 +153,7 @@ export async function fetchFixturesByLeague(
 
  data =
   await apiSportsFetch(
-    `fixtures?league=${leagueId}&season=${season}&_=${cacheBust || Date.now()}`
+    `fixtures?league=${leagueId}&season=${season}`
   );
 
   if (
