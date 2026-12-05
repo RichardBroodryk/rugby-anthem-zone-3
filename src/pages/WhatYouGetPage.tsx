@@ -104,8 +104,8 @@ export default function WhatYouGetPage() {
                     description="Live scores, fixtures, results, and statistical coverage."
                   />
                   <Item
-                    title="Matchday Journeys"
-                    description="Match planning tools including tickets, flights, hotels, and local transport."
+                    title="T-RAZ Travel Guide"
+                    description="Free access to our sister site T-RAZ: city and stadium guides, team routes, tickets advice, hotels, flights and transport."
                   />
                   <Item
                     title="The Rugby Studio"
