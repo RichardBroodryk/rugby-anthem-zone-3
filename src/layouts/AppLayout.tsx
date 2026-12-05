@@ -19,15 +19,7 @@ import styles from "./AppLayout.module.css";
 export default function AppLayout() {
   const location = useLocation();
 
-  const utilityRoutes = [
-    "/tickets",
-    "/flights",
-    "/hotels",
-    "/transport",
-    "/merch",
-    "/matchday-planner",
-    "/matchday-journeys",
-  ];
+  const utilityRoutes = ["/merch"];
 
   const isUtilityPage = utilityRoutes.some((route) =>
     location.pathname.startsWith(route)

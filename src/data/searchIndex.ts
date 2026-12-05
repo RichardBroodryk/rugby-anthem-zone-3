@@ -126,11 +126,11 @@ function buildHubIndex(
       keywords: ["schedule", "calendar"],
     },
     {
-      id: "stadiums",
+      id: "travel",
       type: "hub",
-      title: "Stadiums",
-      route: "/stadiums",
-      keywords: ["venues", "stadiums"],
+      title: "Travel & stadiums (T-RAZ)",
+      route: "/travel",
+      keywords: ["travel", "stadiums", "venues", "hotels", "flights", "tickets", "transport"],
     },
     {
       id: "media",
