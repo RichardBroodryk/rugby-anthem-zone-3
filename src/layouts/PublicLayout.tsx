@@ -1,6 +1,7 @@
 import { Outlet, useLocation, useNavigate } from "react-router-dom";
 import AdBanner from "../components/homepage/AdBanner";
 import styles from "./PublicLayout.module.css";
+import PublicFooter from "../components/PublicFooter";
 
 /**
  * PUBLIC LAYOUT — WAVE 3
@@ -33,12 +34,14 @@ export default function PublicLayout() {
       {!isSplashPage && (
         <div
           className={styles.adBottom}
-          onClick={() => navigate("/what-you-get")}
+          onClick={() => navigate("/signup")}
           style={{ cursor: "pointer" }}
         >
-          <AdBanner text="⭐ Unlock Rugby Anthem Zone Access" />
+          <AdBanner text="⭐ Unlock RAZ International — $4.99 once-off" />
         </div>
       )}
+
+      {!isSplashPage && <PublicFooter />}
     </div>
   );
 }

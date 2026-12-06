@@ -1,4 +1,5 @@
-import { useParams, useNavigate } from "react-router-dom";
+import { useParams, useNavigate, Link } from "react-router-dom";
+import { PRODUCT_NAME, PRICE, PRICE_NOTE, FREE_ANTHEMS, hasPaidAccess, isFreeAnthem } from "../config/product";
 import { useState } from "react";
 import { anthemNations } from "../data/anthemNations";
 import styles from "./NationalAnthemPage.module.css";
@@ -30,6 +31,46 @@ export default function NationalAnthemPage() {
       <PageWrapper imageUrl={razLight}>
         <main className={styles.page}>
           <h2>Anthem not found</h2>
+        </main>
+      </PageWrapper>
+    );
+  }
+
+  // Free taster: only the FREE_ANTHEMS are open without paid access.
+  if (!isFreeAnthem(nation.id) && !hasPaidAccess()) {
+    const freeNations = anthemNations.filter((n) => FREE_ANTHEMS.includes(n.id));
+    return (
+      <PageWrapper imageUrl={razLight}>
+        <main className={styles.page}>
+          <section style={{ maxWidth: 640, margin: "40px auto", textAlign: "center", padding: "0 16px" }}>
+            <img
+              src={`https://flagcdn.com/w160/${nation.code}.png`}
+              alt={`${nation.name} flag`}
+              style={{ width: 96, borderRadius: 8, margin: "0 auto 14px", display: "block" }}
+            />
+            <h1 style={{ margin: "0 0 6px" }}>{nation.name}</h1>
+            <p style={{ margin: "0 0 18px", opacity: 0.85 }}>{nation.anthem.title}</p>
+            <p style={{ fontSize: "1.1rem", margin: "0 0 18px" }}>
+              🔒 This anthem — audio, full lyrics and translation — is part of{" "}
+              <strong>{PRODUCT_NAME}</strong>.
+            </p>
+            <p style={{ fontSize: "2rem", fontWeight: 900, margin: "0 0 4px" }}>{PRICE}</p>
+            <p style={{ margin: "0 0 20px", opacity: 0.8 }}>{PRICE_NOTE}</p>
+            <Link
+              to="/signup"
+              style={{ display: "inline-block", background: "#f0be28", color: "#071528", fontWeight: 800, padding: "14px 26px", borderRadius: 999, textDecoration: "none" }}
+            >
+              Unlock every anthem
+            </Link>
+            <p style={{ marginTop: 28, opacity: 0.85 }}>Free to try now:</p>
+            <p style={{ display: "flex", gap: 16, justifyContent: "center", flexWrap: "wrap" }}>
+              {freeNations.map((n) => (
+                <Link key={n.id} to={`/anthems/${n.id}`} style={{ fontWeight: 700 }}>
+                  {n.name} →
+                </Link>
+              ))}
+            </p>
+          </section>
         </main>
       </PageWrapper>
     );

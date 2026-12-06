@@ -50,21 +50,12 @@ export default function LoginPage() {
       }
 
       if (checkoutIntent) {
-        if (freshTier === "active") {
-          navigate("/home");
-        } else {
-          navigate("/terms", {
-            state: { accessFlow: "checkout" },
-          });
-        }
+        navigate(freshTier === "active" ? "/home" : "/checkout");
         return;
       }
 
-      if (freshTier === "active") {
-        navigate("/home");
-      } else {
-        navigate("/what-you-get");
-      }
+      // Logged in but not paid yet: straight to secure payment.
+      navigate(freshTier === "active" ? "/home" : "/checkout");
     } catch (err) {
       const rawMessage = err instanceof Error ? err.message : "";
       const message = rawMessage.toLowerCase();

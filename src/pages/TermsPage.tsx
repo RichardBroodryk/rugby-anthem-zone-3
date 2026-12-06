@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import styles from "./TermsPage.module.css";
 import { getToken } from "../services/auth";
@@ -17,13 +17,8 @@ export default function TermsPage() {
 
   const [loading, setLoading] = useState(false);
 
-  const isReadOnly = state?.accessFlow === "read-only";
-
-  useEffect(() => {
-    if (!state) {
-      navigate("/welcome", { replace: true });
-    }
-  }, [state, navigate]);
+  // Readable by anyone; the accept button only shows in the old checkout flow.
+  const isReadOnly = state?.accessFlow !== "checkout";
 
   const acceptTerms = async () => {
     const token = getToken();
@@ -181,9 +176,9 @@ export default function TermsPage() {
 
                   <button
                     className={styles.secondaryButton}
-                    onClick={() => navigate("/welcome")}
+                    onClick={() => navigate("/")}
                   >
-                    ← Return to Welcome
+                    ← Back to RAZ
                   </button>
                 </div>
               </section>
