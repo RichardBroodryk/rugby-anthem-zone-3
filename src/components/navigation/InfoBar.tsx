@@ -39,14 +39,13 @@ export default function InfoBar() {
     { label: "Notifications", route: "/notifications" },
     { label: "Tournaments", route: "/tournaments" },
     { label: "Match Center", route: "/match-center" },
-    { label: "Matchday Journeys", route: "/matchday-journeys" },
+    { label: "T-RAZ Travel", route: "/travel" },
     { label: "The Rugby Studio", route: "/media" },
     { label: "Fanzone", route: "/fanzone" },
     { label: "News", route: "/news" },
     { label: "Defining Moments", route: "/defining-moments" },
     { label: "Inside the Game", route: "/inside-the-game" },
     { label: "Calendar", route: "/calendar" },
-    { label: "Stadiums", route: "/stadiums" },
     { label: "Merch", route: "/merch" },
   ];
 

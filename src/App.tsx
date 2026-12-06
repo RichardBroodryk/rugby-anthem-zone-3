@@ -11,6 +11,7 @@ import type { ReactNode } from "react";
 import ScrollToTop from "./utils/ScrollToTop";
 import { getToken } from "./services/auth";
 import RequireTier from "./guards/RequireTier";
+import ExternalRedirect, { StadiumRedirect } from "./components/ExternalRedirect";
 
 /* ================= SPLASH / ONBOARDING ================= */
 import SplashPage from "./pages/SplashPage";
@@ -62,11 +63,6 @@ import LeagueTableDebugPage from "./pages/match-center/LeagueTableDebugPage";
 import ApiLeaguesDebugPage from "./pages/match-center/ApiLeaguesDebugPage";
 import LeagueTableTestPage from "./pages/match-center/LeagueTableTestPage";
 
-/* ================= STADIUMS ================= */
-import StadiumHubPage from "./pages/StadiumHubPage";
-import StadiumPage from "./pages/StadiumPage";
-import StadiumMatchdayPage from "./pages/StadiumMatchdayPage";
-
 /* ================= MEDIA ================= */
 import MediaHubPage from "./pages/MediaHubPage";
 import MatchVideosPage from "./pages/MatchVideosPage";
@@ -101,16 +97,6 @@ import PPVPage from "./pages/PPVPage";
 /* ================= NEWS ================= */
 import NewsHubPage from "./pages/NewsHubPage";
 import MyFeedPage from "./pages/MyFeedPage";
-
-/* ================= MATCHDAY JOURNEYS ================= */
-import MatchdayJourneysPage from "./pages/MatchdayJourneysPage";
-import MatchdayPlannerPage from "./pages/MatchdayPlannerPage";
-
-/* ================= TRAVEL ================= */
-import TicketsPage from "./pages/TicketsPage";
-import FlightsPage from "./pages/FlightsPage";
-import HotelsPage from "./pages/HotelsPage";
-import TransportPage from "./pages/TransportPage";
 
 /* ================= CALENDAR & MERCH ================= */
 import CalendarPage from "./pages/CalendarPage";
@@ -225,6 +211,20 @@ export default function App() {
           <Route path="/access-pending" element={<AccessPendingPage />} />
         </Route>
 
+        {/* ================= TRAVEL → T-RAZ =================
+            Travel content moved to the free T-RAZ site.
+            Old RAZ links forward to the matching T-RAZ page. */}
+        <Route path="/travel" element={<ExternalRedirect path="/" />} />
+        <Route path="/tickets" element={<ExternalRedirect path="/world-cup-2027/tickets/" />} />
+        <Route path="/flights" element={<ExternalRedirect path="/world-cup-2027/" />} />
+        <Route path="/hotels" element={<ExternalRedirect path="/world-cup-2027/" />} />
+        <Route path="/transport" element={<ExternalRedirect path="/world-cup-2027/" />} />
+        <Route path="/matchday-journeys" element={<ExternalRedirect path="/world-cup-2027/teams/" />} />
+        <Route path="/matchday-planner" element={<ExternalRedirect path="/world-cup-2027/teams/" />} />
+        <Route path="/stadiums" element={<ExternalRedirect path="/world-cup-2027/" />} />
+        <Route path="/stadium/:slug" element={<StadiumRedirect />} />
+        <Route path="/stadium/:slug/matchday" element={<StadiumRedirect />} />
+
         {/* ================= PAID APP SHELL ================= */}
         <Route
           element={
@@ -296,13 +296,6 @@ export default function App() {
             element={<LeagueTablePage />}
           />
 
-          {/* STADIUMS */}
-          <Route path="/stadiums" element={<StadiumHubPage />} />
-          <Route path="/stadium/:slug" element={<StadiumPage />} />
-          <Route
-            path="/stadium/:slug/matchday"
-            element={<StadiumMatchdayPage />}
-          />
 
           {/* MEDIA */}
           <Route path="/media" element={<MediaHubPage />} />
@@ -369,21 +362,6 @@ export default function App() {
           <Route path="/news" element={<NewsHubPage />} />
           <Route path="/news/feed" element={<MyFeedPage />} />
 
-          {/* MATCHDAY JOURNEYS */}
-          <Route
-            path="/matchday-journeys"
-            element={<MatchdayJourneysPage />}
-          />
-          <Route
-            path="/matchday-planner"
-            element={<MatchdayPlannerPage />}
-          />
-
-          {/* TRAVEL */}
-          <Route path="/tickets" element={<TicketsPage />} />
-          <Route path="/flights" element={<FlightsPage />} />
-          <Route path="/hotels" element={<HotelsPage />} />
-          <Route path="/transport" element={<TransportPage />} />
 
           {/* CALENDAR */}
           <Route path="/calendar" element={<CalendarPage />} />

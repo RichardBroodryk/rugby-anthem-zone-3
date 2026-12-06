@@ -216,13 +216,13 @@ export default function HomePage() {
             />
 
             <HubCard
-              title="Matchday Journeys"
+              title="Travel with T-RAZ"
               image={matchDayImage}
-              to="/matchday-journeys"
+              to="/travel"
               features={[
                 { label: "Flights", icon: <AirplaneIcon /> },
                 { label: "Tickets", icon: <TicketIcon /> },
-                { label: "Transport", icon: <TruckIcon /> },
+                { label: "Hotels & transport", icon: <TruckIcon /> },
               ]}
             />
 
