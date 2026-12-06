@@ -1,5 +1,8 @@
 import { Link, useNavigate } from "react-router-dom";
 import { useEffect } from "react";
+import "@fontsource/bebas-neue/400.css";
+import "@fontsource/barlow-condensed/600.css";
+import "@fontsource/barlow-condensed/700.css";
 import styles from "./LandingPage.module.css";
 import razLogo from "../assets/images/raz/splashlogo.png";
 import PublicFooter from "../components/PublicFooter";
@@ -139,7 +142,7 @@ export default function LandingPage() {
           <strong>Going to World Cup 2027?</strong>
           <span>Free city guides, stadiums, pubs and routes for all 24 teams.</span>
         </div>
-        <a href={TRAZ_URL} className={styles.secondary}>Open T-RAZ</a>
+        <a href={TRAZ_URL} className={styles.warm}>Open T-RAZ</a>
       </section>
 
       <PublicFooter />
