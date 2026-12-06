@@ -14,9 +14,11 @@ import RequireTier from "./guards/RequireTier";
 import ExternalRedirect, { StadiumRedirect } from "./components/ExternalRedirect";
 
 /* ================= SPLASH / ONBOARDING ================= */
-import SplashPage from "./pages/SplashPage";
+import LandingPage from "./pages/LandingPage";
+import PrivacyPage from "./pages/PrivacyPage";
+import RefundPage from "./pages/RefundPage";
+import AdaptiveLayout from "./layouts/AdaptiveLayout";
 import SecondarySplashPage from "./pages/SecondarySplashPage";
-import WelcomePage from "./pages/WelcomePage";
 import WhatYouGetPage from "./pages/WhatYouGetPage";
 import TermsPage from "./pages/TermsPage";
 import AccessPendingPage from "./pages/AccessPendingPage";
@@ -200,9 +202,12 @@ export default function App() {
 
         {/* ================= PUBLIC ACCESS FLOW ================= */}
         <Route element={<PublicLayout />}>
-          <Route path="/" element={<SplashPage />} />
+          <Route path="/" element={<LandingPage />} />
           <Route path="/splash-intro" element={<SecondarySplashPage />} />
-          <Route path="/welcome" element={<WelcomePage />} />
+          <Route path="/welcome" element={<Navigate to="/" replace />} />
+          <Route path="/privacy" element={<PrivacyPage />} />
+          <Route path="/refunds" element={<RefundPage />} />
+          <Route path="/contact" element={<ContactPage />} />
           <Route path="/what-you-get" element={<WhatYouGetPage />} />
           <Route path="/signup" element={<SignupPage />} />
           <Route path="/login" element={<LoginPage />} />
@@ -225,6 +230,14 @@ export default function App() {
         <Route path="/stadium/:slug" element={<StadiumRedirect />} />
         <Route path="/stadium/:slug/matchday" element={<StadiumRedirect />} />
 
+        {/* ================= FREE TASTER: ANTHEMS =================
+            Open to everyone. Free anthems play for all; the rest show a
+            locked screen unless the account has paid access. */}
+        <Route element={<AdaptiveLayout />}>
+          <Route path="/anthems" element={<NationalAnthemsDirectory />} />
+          <Route path="/anthems/:nationId" element={<NationalAnthemPage />} />
+        </Route>
+
         {/* ================= PAID APP SHELL ================= */}
         <Route
           element={
@@ -235,7 +248,6 @@ export default function App() {
         >
           {/* ACCOUNT */}
           <Route path="/profile" element={<ProfilePage />} />
-          <Route path="/contact" element={<ContactPage />} />
           <Route path="/account/settings" element={<AccountSettingsPage />} />
 
           {/* ================= PAID CONTENT =================
@@ -252,9 +264,6 @@ export default function App() {
           <Route path="/home" element={<HomePage />} />
 
 
-          {/* ANTHEMS */}
-          <Route path="/anthems" element={<NationalAnthemsDirectory />} />
-          <Route path="/anthems/:nationId" element={<NationalAnthemPage />} />
 
           {/* TOURNAMENTS */}
           <Route path="/tournaments" element={<TournamentsHubPage />} />

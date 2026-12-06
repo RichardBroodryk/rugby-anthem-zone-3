@@ -1,39 +1,19 @@
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, Link } from "react-router-dom";
 import styles from "./SignupPage.module.css";
 import { registerUser } from "../services/auth";
+import { PRODUCT_NAME, PRICE, PRICE_NOTE } from "../config/product";
 
 /**
  * SIGNUP PAGE — POLISH PASS
  * Single Rugby Anthem Zone signup page for the one-tier paid model.
  */
 
-const COUNTRIES = [
-  "South Africa",
-  "Argentina",
-  "Australia",
-  "New Zealand",
-  "United Kingdom",
-  "Ireland",
-  "France",
-  "Japan",
-  "United States",
-  "Fiji",
-  "Samoa",
-  "Georgia",
-  "Scotland",
-  "Wales",
-  "Spain",
-  "Portugal",
-  "Namibia",
-  "Zimbabwe",
-  "Other",
-];
 
 export default function SignupPage() {
   const navigate = useNavigate();
 
-  const [country, setCountry] = useState("");
+  const [acceptedTerms, setAcceptedTerms] = useState(false);
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
@@ -43,11 +23,6 @@ export default function SignupPage() {
   const isValidEmail = (value: string) => /\S+@\S+\.\S+/.test(value);
 
   const handleSignup = async () => {
-    if (!country) {
-      setError("Please select your country to continue.");
-      return;
-    }
-
     if (!email || !password) {
       setError("Please enter email and password.");
       return;
@@ -58,19 +33,24 @@ export default function SignupPage() {
       return;
     }
 
+    if (password.length < 8) {
+      setError("Please use a password of at least 8 characters.");
+      return;
+    }
+
+    if (!acceptedTerms) {
+      setError("Please accept the terms to continue.");
+      return;
+    }
+
     setLoading(true);
     setError("");
 
     try {
-      await registerUser(email, password);
+      const result = await registerUser(email, password);
 
-      navigate("/terms", {
-        state: {
-          country,
-          accessFlow: "checkout",
-          email,
-        },
-      });
+      // Existing paid members go straight in; everyone else to Paddle.
+      navigate(result.hasAccess ? "/home" : "/checkout");
     } catch (err) {
       const message = err instanceof Error ? err.message : "Signup failed";
 
@@ -103,12 +83,12 @@ export default function SignupPage() {
                   RAZ ACCESS • ACCOUNT SETUP • INTERNATIONAL RUGBY
                 </span>
 
-                <h1>RAZ Premium Access</h1>
+                <h1>{PRODUCT_NAME}</h1>
 
                 <p className={styles.subtitle}>
-                  Create your Rugby Anthem Zone account to continue to terms
-                  and checkout, and unlock the full international rugby
-                  experience.
+                  Create your account, then pay once on Paddle&apos;s secure
+                  checkout to unlock every anthem, the match centre and
+                  rugby heritage.
                 </p>
               </div>
             </div>
@@ -123,8 +103,7 @@ export default function SignupPage() {
                   <h2>Create Your Account</h2>
 
                   <p className={styles.formIntro}>
-                    Set up your Rugby Anthem Zone account, choose your country,
-                    and continue into terms and checkout.
+                    Two quick steps: create your account, then pay securely.
                   </p>
                 </div>
 
@@ -185,38 +164,32 @@ export default function SignupPage() {
                     </div>
                   </div>
 
-                  <div className={styles.fieldGroup}>
-                    <label className={styles.label}>
-                      Select your country
-                    </label>
-
-                    <select
-                      value={country}
+                  <label style={{ display: "flex", gap: 10, alignItems: "flex-start", fontSize: "0.95rem", lineHeight: 1.4 }}>
+                    <input
+                      type="checkbox"
+                      checked={acceptedTerms}
                       onChange={(e) => {
-                        setCountry(e.target.value);
+                        setAcceptedTerms(e.target.checked);
                         setError("");
                       }}
-                      className={styles.select}
-                    >
-                      <option value="">— Select country —</option>
-
-                      {COUNTRIES.map((c) => (
-                        <option key={c} value={c}>
-                          {c === "Other" ? "Other (Global)" : c}
-                        </option>
-                      ))}
-                    </select>
-                  </div>
+                      style={{ marginTop: 3 }}
+                    />
+                    <span>
+                      I accept the <Link to="/terms" target="_blank">terms</Link>,{" "}
+                      <Link to="/privacy" target="_blank">privacy policy</Link> and{" "}
+                      <Link to="/refunds" target="_blank">refund policy</Link>.
+                    </span>
+                  </label>
 
                   {error && <p className={styles.error}>{error}</p>}
                 </div>
 
                 <div className={styles.pricingBox}>
-                  <p className={styles.price}>RAZ Premium</p>
+                  <p className={styles.price}>{PRODUCT_NAME} — {PRICE}</p>
 
                   <p className={styles.psychology}>
-                    Secure once-off access. Final pricing and payment details
-                    are shown at checkout.
+                    {PRICE_NOTE}. You&apos;ll pay securely with Paddle on the
+                    next screen.
                   </p>
                 </div>
 
@@ -226,7 +199,7 @@ export default function SignupPage() {
                     onClick={handleSignup}
                     disabled={loading}
                   >
-                    {loading ? "Creating account..." : "Continue to Terms"}
+                    {loading ? "Creating account..." : "Continue to secure payment"}
                   </button>
                 </div>
               </section>

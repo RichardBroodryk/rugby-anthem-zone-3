@@ -1,6 +1,8 @@
 import { useNavigate } from "react-router-dom";
 import styles from "./NationalAnthemsDirectory.module.css";
 import { anthemNations } from "../data/anthemNations";
+import { Link } from "react-router-dom";
+import { PRODUCT_NAME, PRICE, hasPaidAccess, isFreeAnthem } from "../config/product";
 
 import PageWrapper from "../components/layout/PageWrapper";
 import razLight from "../assets/images/raz/razlight2.png";
@@ -16,6 +18,7 @@ function getAccentColor(colors: string[]) {
 
 export default function NationalAnthemsDirectory() {
   const navigate = useNavigate();
+  const paid = hasPaidAccess();
 
   return (
   <PageWrapper imageUrl={razLight}>
@@ -33,6 +36,14 @@ export default function NationalAnthemsDirectory() {
           Explore the pride, ritual, and heritage of rugby nations
           through their national anthems.
         </p>
+        {!paid && (
+          <p style={{ marginTop: 10 }}>
+            South Africa, New Zealand and Australia are free.{" "}
+            <Link to="/signup" style={{ fontWeight: 800 }}>
+              Unlock all anthems with {PRODUCT_NAME} — {PRICE} once-off
+            </Link>
+          </p>
+        )}
       </header>
 
       <section className={styles.grid}>
@@ -69,6 +80,11 @@ export default function NationalAnthemsDirectory() {
               <div className={styles.info}>
                 <h3>{nation.name}</h3>
                 <p>{nation.anthem.title}</p>
+                {!paid && (
+                  <p style={{ fontWeight: 800, marginTop: 4 }}>
+                    {isFreeAnthem(nation.id) ? "▶ Free" : "🔒 Members"}
+                  </p>
+                )}
               </div>
             </button>
           );
