@@ -4,7 +4,7 @@ import "@fontsource/bebas-neue/400.css";
 import "@fontsource/barlow-condensed/600.css";
 import "@fontsource/barlow-condensed/700.css";
 import styles from "./LandingPage.module.css";
-import razLogo from "../assets/images/raz/splashlogo.png";
+import razLogo from "../assets/images/raz/raz-logo-2026.webp";
 import PublicFooter from "../components/PublicFooter";
 import { anthemNations } from "../data/anthemNations";
 import {

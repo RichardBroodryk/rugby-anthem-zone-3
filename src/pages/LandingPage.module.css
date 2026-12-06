@@ -5,7 +5,10 @@
 .login:hover { border-color: #f0be28; color: #f0be28; }
 
 .hero { text-align: center; padding: 24px 20px 56px; max-width: 760px; margin: 0 auto; }
-.logo { width: min(380px, 85vw); height: auto; margin: -30px auto -10px; display: block; }
+.logo { width: min(340px, 78vw); height: auto; margin: 0 auto 6px; display: block;
+  /* fade the logo's own dark background into the page */
+  -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 52%, transparent 71%);
+  mask-image: radial-gradient(circle at 50% 50%, #000 52%, transparent 71%); }
 .kicker { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-size: 1rem !important; display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #f3dc93; margin-bottom: 10px; }
 .hero h1 { font-family: "Bebas Neue", Impact, "Arial Narrow", sans-serif; font-weight: 400; text-transform: uppercase; letter-spacing: 0.04em; font-size: clamp(3rem, 11vw, 5.2rem); margin: 0 0 10px; line-height: 0.95; }
 .lead { font-size: 1.15rem; opacity: 0.92; margin: 0 auto 26px; max-width: 600px; line-height: 1.5; }
