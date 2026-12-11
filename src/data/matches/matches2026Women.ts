@@ -307,7 +307,8 @@ export const matches2026Women: MatchData[] = [
     venue: "Athlone Stadium, Cape Town",
     home: { name: "South Africa W", country: "south-africa" },
     away: { name: "Ireland W", country: "ireland" },
-    state: "upcoming",
+    score: { home: 27, away: 40 },
+    state: "final",
     startTime: "TBD",
   },
   {
@@ -322,7 +323,8 @@ export const matches2026Women: MatchData[] = [
     venue: "Athlone Stadium, Cape Town",
     home: { name: "South Africa W", country: "south-africa" },
     away: { name: "Ireland W", country: "ireland" },
-    state: "upcoming",
+    score: { home: 17, away: 38 },
+    state: "final",
     startTime: "TBD",
   },
 
