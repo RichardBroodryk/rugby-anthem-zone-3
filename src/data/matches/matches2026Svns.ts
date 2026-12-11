@@ -1215,7 +1215,7 @@ const rawMatches: Omit<
   // POOL A
 
   {
-    id: 32001,
+    id: 34001,
     competitionId: "svns",
     tournament: "HSBC SVNS World Championship 2026",
     tournamentInstanceId: "svns-2026",
@@ -1244,7 +1244,7 @@ const rawMatches: Omit<
   },
 
   {
-    id: 32002,
+    id: 34002,
     competitionId: "svns",
     tournament: "HSBC SVNS World Championship 2026",
     tournamentInstanceId: "svns-2026",
@@ -1275,7 +1275,7 @@ const rawMatches: Omit<
   // POOL B
 
   {
-    id: 32101,
+    id: 34101,
     competitionId: "svns",
     tournament: "HSBC SVNS World Championship 2026",
     tournamentInstanceId: "svns-2026",
@@ -1304,7 +1304,7 @@ const rawMatches: Omit<
   },
 
   {
-    id: 32102,
+    id: 34102,
     competitionId: "svns",
     tournament: "HSBC SVNS World Championship 2026",
     tournamentInstanceId: "svns-2026",
@@ -1335,7 +1335,7 @@ const rawMatches: Omit<
   // POOL C
 
   {
-    id: 32201,
+    id: 34201,
     competitionId: "svns",
     tournament: "HSBC SVNS World Championship 2026",
     tournamentInstanceId: "svns-2026",
@@ -1364,7 +1364,7 @@ const rawMatches: Omit<
   },
 
   {
-    id: 32202,
+    id: 34202,
     competitionId: "svns",
     tournament: "HSBC SVNS World Championship 2026",
     tournamentInstanceId: "svns-2026",
@@ -1397,7 +1397,7 @@ const rawMatches: Omit<
      ================================================== */
 
   {
-    id: 32301,
+    id: 34301,
     competitionId: "svns",
     tournament: "HSBC SVNS World Championship 2026",
     tournamentInstanceId: "svns-2026",
@@ -1425,7 +1425,7 @@ const rawMatches: Omit<
   },
 
   {
-    id: 32302,
+    id: 34302,
     competitionId: "svns",
     tournament: "HSBC SVNS World Championship 2026",
     tournamentInstanceId: "svns-2026",
@@ -1453,7 +1453,7 @@ const rawMatches: Omit<
   },
 
   {
-    id: 32303,
+    id: 34303,
     competitionId: "svns",
     tournament: "HSBC SVNS World Championship 2026",
     tournamentInstanceId: "svns-2026",
@@ -1481,7 +1481,7 @@ const rawMatches: Omit<
   },
 
   {
-    id: 32304,
+    id: 34304,
     competitionId: "svns",
     tournament: "HSBC SVNS World Championship 2026",
     tournamentInstanceId: "svns-2026",
@@ -1724,7 +1724,7 @@ const rawMatches: Omit<
   },
 
   {
-  id: 32102,
+  id: 36102,
   competitionId: "svns",
   tournament: "HSBC SVNS World Championship 2026",
   tournamentInstanceId: "svns-2026",
@@ -1758,7 +1758,7 @@ const rawMatches: Omit<
 },
 
 {
-  id: 32103,
+  id: 36103,
   competitionId: "svns",
   tournament: "HSBC SVNS World Championship 2026",
   tournamentInstanceId: "svns-2026",
@@ -1792,7 +1792,7 @@ const rawMatches: Omit<
 },
 
 {
-  id: 32104,
+  id: 36104,
   competitionId: "svns",
   tournament: "HSBC SVNS World Championship 2026",
   tournamentInstanceId: "svns-2026",
@@ -1825,7 +1825,7 @@ const rawMatches: Omit<
   state: "final",
 },
 {
-  id: 32201,
+  id: 36201,
   competitionId: "svns",
   tournament: "HSBC SVNS World Championship 2026",
   tournamentInstanceId: "svns-2026",
@@ -1859,7 +1859,7 @@ const rawMatches: Omit<
 },
 
 {
-  id: 32202,
+  id: 36202,
   competitionId: "svns",
   tournament: "HSBC SVNS World Championship 2026",
   tournamentInstanceId: "svns-2026",
@@ -2018,7 +2018,7 @@ const rawMatches: Omit<
 /* ================= MEN ================= */
 
 {
-  id: 32301,
+  id: 36301,
   competitionId: "svns",
   tournament: "HSBC SVNS World Championship 2026",
   tournamentInstanceId: "svns-2026",
@@ -2047,7 +2047,7 @@ const rawMatches: Omit<
 },
 
 {
-  id: 32302,
+  id: 36302,
   competitionId: "svns",
   tournament: "HSBC SVNS World Championship 2026",
   tournamentInstanceId: "svns-2026",
