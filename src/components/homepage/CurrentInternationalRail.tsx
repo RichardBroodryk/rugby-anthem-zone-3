@@ -11,18 +11,14 @@ interface CurrentInternationalRailProps {
   loading: boolean;
 }
 
-const SECONDARY_RAIL_COMPETITIONS = new Set<string>([
-  "world-rugby-nations-cup",
-  "pacific-nations",
-  "womens-internationals",
-  "wxv1",
-]);
+/* Upcoming tournament shown in this rail (men's only). */
+const RAIL_TOURNAMENT_INSTANCE = "six-nations-2027";
 
 export default function CurrentInternationalRail({ matches, loading }: CurrentInternationalRailProps) {
   const currentMatches = useMemo(() => {
     return matches
       .filter((match) => {
-        if (!SECONDARY_RAIL_COMPETITIONS.has(match.competitionId)) {
+        if (match.tournamentInstanceId !== RAIL_TOURNAMENT_INSTANCE) {
           return false;
         }
 
@@ -39,8 +35,8 @@ export default function CurrentInternationalRail({ matches, loading }: CurrentIn
     <section className={styles.section}>
       <div className={styles.header}>
         <div>
-          <h2>Tier 2 & Women's International Rugby</h2>
-          <p>Upcoming World Rugby Nations Cup and Women's internationals</p>
+          <h2>Coming up: Six Nations 2027</h2>
+          <p>5 February – 13 March 2027 · all 15 fixtures</p>
         </div>
       </div>
 

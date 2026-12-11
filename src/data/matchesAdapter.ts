@@ -1099,6 +1099,26 @@ export async function getTournamentMatches(
     .filter(
       (match) => {
         /*
+         * A match that belongs to another edition of the
+         * same tournament (e.g. Six Nations 2026 vs 2027)
+         * stays on that edition's page.
+         */
+
+        if (
+          tournament.instanceId &&
+          match.tournamentInstanceId &&
+          match.tournamentInstanceId !==
+            tournament.instanceId &&
+          tournaments2026.some(
+            (t) =>
+              t.instanceId ===
+              match.tournamentInstanceId
+          )
+        ) {
+          return false;
+        }
+
+        /*
          * Direct concept match.
          */
 
