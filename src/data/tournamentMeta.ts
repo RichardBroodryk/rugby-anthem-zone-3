@@ -44,6 +44,23 @@ export const tournaments2026: TournamentMeta[] = [
   },
 
   {
+    conceptId: "six-nations",
+    instanceId: "six-nations-2027",
+    name: "Six Nations",
+    year: 2027,
+    gender: "men",
+    type: "tournament",
+    status: "planned",
+    matchKey: "Six Nations 2027",
+    heroBadge: "COMING UP",
+    heroSubtitle: "5 February – 13 March 2027",
+    route: "/tournaments/men/six-nations-2027",
+    window: "5 February – 13 March 2027",
+    matchesPlayed: 0,
+    totalMatches: 15,
+  },
+
+  {
     conceptId: "nations-championship",
     instanceId: "nations-championship-2026",
     name: "Nations Championship",

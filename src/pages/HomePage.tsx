@@ -34,9 +34,6 @@ import CalendarIcon from "../components/icons/CalendarIcon";
 import ShoppingBagIcon from "../components/icons/ShoppingBagIcon";
 import ArchiveIcon from "../components/icons/ArchiveIcon";
 
-/* WOMEN'S RUGBY BANNER */
-import wxvWomensBanner from "../assets/images/raz/wxv-womens-banner.png";
-
 /* IMAGES */
 import anthemsImage from "../assets/images/raz/anthems-page.png";
 import tournamentsImage from "../assets/images/raz/tournament-hub-page.png";
@@ -75,7 +72,7 @@ export default function HomePage() {
   const [featuredMatchIds, setFeaturedMatchIds] = useState<number[]>([]);
 
   const featuredTournament =
-    tournaments2026.find((t) => t.conceptId === "nations-championship") ??
+    tournaments2026.find((t) => t.instanceId === "six-nations-2027") ??
     tournaments2026.find((t) => t.status === "active") ??
     tournaments2026[0];
 
@@ -120,16 +117,6 @@ export default function HomePage() {
         <HeroCard />
 
         <InfoBar />
-
-        {/* ====== WXV WOMEN'S RUGBY BANNER ====== */}
-        <section className={styles.womensBannerSection}>
-          <img
-            src={wxvWomensBanner}
-            alt="WXV Women's Rugby"
-            className={styles.womensBannerImage}
-          />
-        </section>
-        {/* ====== END WXV WOMEN'S RUGBY BANNER ====== */}
 
         <FeaturedMatchCard
           matches={matches}

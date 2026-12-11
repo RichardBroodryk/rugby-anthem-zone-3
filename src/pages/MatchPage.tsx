@@ -413,6 +413,11 @@ export default function MatchPage() {
       const tournament =
         tournaments2026.find(
           (t) =>
+            t.instanceId ===
+            match.tournamentInstanceId
+        ) ??
+        tournaments2026.find(
+          (t) =>
             t.conceptId ===
               match.competitionId ||
             t.route ===
