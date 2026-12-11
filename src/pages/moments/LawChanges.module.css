@@ -121,6 +121,104 @@
   margin-bottom: 0;
 }
 
+/* ================= 2026 FEATURE ================= */
+.yearFeature {
+  padding: 32px 32px 28px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+.yearBadge {
+  display: inline-block;
+  padding: 4px 12px;
+  margin-bottom: 10px;
+  border-radius: 999px;
+  background: #0f172a;
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.yearFeature h2 {
+  margin-bottom: 12px;
+  font-size: 1.6rem;
+  color: #0f172a;
+}
+
+.yearIntro,
+.yearOutro {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: #1f2933;
+}
+
+.yearOutro {
+  margin-top: 24px;
+  font-style: italic;
+}
+
+.changeList {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.change {
+  padding: 16px 18px;
+  border-left: 4px solid #94a3b8;
+  border-radius: 10px;
+  background: #f8fafc;
+}
+
+.changeHot {
+  border-left-color: #b91c1c;
+  background: #fef2f2;
+}
+
+.changeDate {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.change h3 {
+  margin: 4px 0 8px;
+  font-size: 1.1rem;
+  color: #0f172a;
+}
+
+.change p,
+.change li {
+  font-size: 0.97rem;
+  line-height: 1.7;
+  color: #1f2933;
+}
+
+.change p + p {
+  margin-top: 10px;
+}
+
+.change ul {
+  margin: 8px 0 0;
+  padding-left: 20px;
+}
+
+.change li + li {
+  margin-top: 6px;
+}
+
+@media (max-width: 600px) {
+  .yearFeature {
+    padding: 24px 18px 20px;
+  }
+}
+
 /* ================= RESPONSIVE ================= */
 @media (max-width: 900px) {
   .hero {
