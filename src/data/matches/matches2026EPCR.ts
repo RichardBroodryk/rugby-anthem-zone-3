@@ -11,7 +11,7 @@ export const matches2026EPCR: MatchData[] = [
   // ==================================================
 
   {
-    id: 9001,
+    id: 9301,
     matchKey: "dragons-vs-usap-epcr",
     competitionId: "challenge-cup",
     tournamentInstanceId: "epcr-challenge-cup-2027",
@@ -28,7 +28,7 @@ export const matches2026EPCR: MatchData[] = [
   },
 
   {
-    id: 9002,
+    id: 9302,
     matchKey: "edinburgh-vs-toulon-epcr",
     competitionId: "challenge-cup",
     tournamentInstanceId: "epcr-challenge-cup-2027",
@@ -45,7 +45,7 @@ export const matches2026EPCR: MatchData[] = [
   },
 
   {
-    id: 9003,
+    id: 9303,
     matchKey: "lou-vs-sharks-epcr",
     competitionId: "challenge-cup",
     tournamentInstanceId: "epcr-challenge-cup-2027",
@@ -62,7 +62,7 @@ export const matches2026EPCR: MatchData[] = [
   },
 
   {
-    id: 9004,
+    id: 9304,
     matchKey: "black-lion-vs-ospreys-epcr",
     competitionId: "challenge-cup",
     tournamentInstanceId: "epcr-challenge-cup-2027",
@@ -79,7 +79,7 @@ export const matches2026EPCR: MatchData[] = [
   },
 
   {
-    id: 9005,
+    id: 9305,
     matchKey: "zebre-vs-ulster-epcr",
     competitionId: "challenge-cup",
     tournamentInstanceId: "epcr-challenge-cup-2027",
@@ -96,7 +96,7 @@ export const matches2026EPCR: MatchData[] = [
   },
 
   {
-    id: 9006,
+    id: 9306,
     matchKey: "scarlets-vs-newcastle-epcr",
     competitionId: "challenge-cup",
     tournamentInstanceId: "epcr-challenge-cup-2027",
@@ -113,7 +113,7 @@ export const matches2026EPCR: MatchData[] = [
   },
 
   {
-    id: 9007,
+    id: 9307,
     matchKey: "bayonne-vs-cheetahs-epcr",
     competitionId: "challenge-cup",
     tournamentInstanceId: "epcr-challenge-cup-2027",
@@ -130,7 +130,7 @@ export const matches2026EPCR: MatchData[] = [
   },
 
   {
-    id: 9008,
+    id: 9308,
     matchKey: "harlequins-vs-vannes-epcr",
     competitionId: "challenge-cup",
     tournamentInstanceId: "epcr-challenge-cup-2027",
@@ -147,7 +147,7 @@ export const matches2026EPCR: MatchData[] = [
   },
 
   {
-    id: 9009,
+    id: 9309,
     matchKey: "castres-vs-benetton-epcr",
     competitionId: "challenge-cup",
     tournamentInstanceId: "epcr-challenge-cup-2027",

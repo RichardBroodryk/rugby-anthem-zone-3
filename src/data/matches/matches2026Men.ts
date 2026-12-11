@@ -361,7 +361,7 @@ export const matches2026Men: MatchData[] = [
   },
 
   {
-  id: 8001,
+  id: 2995,
   matchKey: "polska-vs-czechy-2026",
   competitionId: "international-tests",
   tournamentInstanceId: INTERNATIONAL_TESTS_2026,
@@ -395,7 +395,7 @@ export const matches2026Men: MatchData[] = [
 },
 
 {
-  id: 3011,
+  id: 2996,
   matchKey: "japan-vs-fiji-2026",
   competitionId: "international-tests",
   tournamentInstanceId: INTERNATIONAL_TESTS_2026,
@@ -509,7 +509,7 @@ export const matches2026Men: MatchData[] = [
 
   // ----- ROUND 2 (FINAL) -----
   {
-    id: 3011,
+    id: 3016,
     matchKey: "new-zealand-vs-italy",
     competitionId: "nations-championship",
     tournamentInstanceId: NATIONS_CHAMPIONSHIP_2026,
