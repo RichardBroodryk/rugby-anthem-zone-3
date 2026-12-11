@@ -171,7 +171,8 @@ export const matches2026Investec: MatchData[] = [
     venue: "Stade du Hameau, Pau",
     home: { name: "Section Paloise", country: "investec-pau" },
     away: { name: "Leicester Tigers", country: "investec-leicester" },
-    state: "upcoming",
+    score: { home: 41, away: 17 },
+    state: "final",
     startTime: "12:00",
   },
   {

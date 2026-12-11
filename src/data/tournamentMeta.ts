@@ -50,12 +50,12 @@ export const tournaments2026: TournamentMeta[] = [
     year: 2026,
     gender: "men",
     type: "global",
-    status: "active",
+    status: "completed",
     matchKey: "Nations Championship 2026",
     route: "/tournaments/men/nations-championship-2026",
-    currentRound: 3,
-    matchesPlayed: 18,
-    totalMatches: 48,
+    champion: "France",
+    matchesPlayed: 42,
+    totalMatches: 42,
   },
 
   {
