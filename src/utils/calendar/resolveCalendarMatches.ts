@@ -27,7 +27,7 @@ const TOURNAMENT_INSTANCE_MAP: Record<string, string> = {
   "test-matches": "international-tests-2026",
 
   // SAFETY
-  "six-nations": "six-nations-2026",
+  "six-nations": "six-nations-2027",
 };
 
 /* ================= HELPERS ================= */

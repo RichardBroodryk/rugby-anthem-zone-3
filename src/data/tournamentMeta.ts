@@ -30,21 +30,6 @@ export const tournaments2026: TournamentMeta[] = [
 
   {
     conceptId: "six-nations",
-    instanceId: "six-nations-2026",
-    name: "Six Nations",
-    year: 2026,
-    gender: "men",
-    type: "tournament",
-    status: "completed",
-    matchKey: "Six Nations 2026",
-    route: "/tournaments/men/six-nations-2026",
-    champion: "Ireland",
-    matchesPlayed: 15,
-    totalMatches: 15,
-  },
-
-  {
-    conceptId: "six-nations",
     instanceId: "six-nations-2027",
     name: "Six Nations",
     year: 2027,
