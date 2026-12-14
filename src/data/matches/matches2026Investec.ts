@@ -220,7 +220,8 @@ export const matches2026Investec: MatchData[] = [
     venue: "Stade Jean-Bouin, Paris",
     home: { name: "Stade Français Paris", country: "investec-stade-francais" },
     away: { name: "Northampton Saints", country: "investec-northampton" },
-    state: "upcoming",
+    score: { home: 31, away: 38 },
+    state: "final",
     startTime: "21:00",
   },
   {
@@ -235,7 +236,8 @@ export const matches2026Investec: MatchData[] = [
     venue: "Scotstoun Stadium, Glasgow",
     home: { name: "Glasgow Warriors", country: "investec-glasgow" },
     away: { name: "Section Paloise", country: "investec-pau" },
-    state: "upcoming",
+    score: { home: 43, away: 12 },
+    state: "final",
     startTime: "20:00",
   },
   {
@@ -250,7 +252,8 @@ export const matches2026Investec: MatchData[] = [
     venue: "Ellis Park, Johannesburg",
     home: { name: "10bet Lions", country: "investec-lions" },
     away: { name: "Stade Toulousain", country: "investec-toulouse" },
-    state: "upcoming",
+    score: { home: 7, away: 28 },
+    state: "final",
     startTime: "15:00",
   },
   {
@@ -265,7 +268,8 @@ export const matches2026Investec: MatchData[] = [
     venue: "Mattioli Woods Welford Road, Leicester",
     home: { name: "Leicester Tigers", country: "investec-leicester" },
     away: { name: "ASM Clermont Auvergne", country: "investec-clermont" },
-    state: "upcoming",
+    score: { home: 28, away: 14 },
+    state: "final",
     startTime: "15:15",
   },
   {
@@ -280,7 +284,8 @@ export const matches2026Investec: MatchData[] = [
     venue: "Septeo Stadium, Montpellier",
     home: { name: "Montpellier Hérault Rugby", country: "investec-montpellier" },
     away: { name: "Vodacom Bulls", country: "investec-bulls" },
-    state: "upcoming",
+    score: { home: 26, away: 29 },
+    state: "final",
     startTime: "16:15",
   },
   {
@@ -295,7 +300,8 @@ export const matches2026Investec: MatchData[] = [
     venue: "Laya Arena, Dublin",
     home: { name: "Leinster Rugby", country: "investec-leinster" },
     away: { name: "Sale Sharks", country: "investec-sale" },
-    state: "upcoming",
+    score: { home: 31, away: 34 },
+    state: "final",
     startTime: "17:30",
   },
   {
@@ -310,7 +316,8 @@ export const matches2026Investec: MatchData[] = [
     venue: "StoneX Stadium, London",
     home: { name: "Saracens", country: "investec-saracens" },
     away: { name: "Stade Rochelais", country: "investec-la-rochelle" },
-    state: "upcoming",
+    score: { home: 26, away: 29 },
+    state: "final",
     startTime: "17:30",
   },
   {
@@ -325,7 +332,8 @@ export const matches2026Investec: MatchData[] = [
     venue: "Ashton Gate, Bristol",
     home: { name: "Bristol Bears", country: "investec-bristol" },
     away: { name: "Munster Rugby", country: "investec-munster" },
-    state: "upcoming",
+    score: { home: 14, away: 15 },
+    state: "final",
     startTime: "20:00",
   },
   {
@@ -340,7 +348,8 @@ export const matches2026Investec: MatchData[] = [
     venue: "Cardiff Arms Park, Cardiff",
     home: { name: "Cardiff Rugby", country: "investec-cardiff" },
     away: { name: "Bath Rugby", country: "investec-bath" },
-    state: "upcoming",
+    score: { home: 35, away: 40 },
+    state: "final",
     startTime: "20:00",
   },
   {
@@ -355,7 +364,8 @@ export const matches2026Investec: MatchData[] = [
     venue: "Sandy Park, Exeter",
     home: { name: "Exeter Chiefs", country: "investec-exeter" },
     away: { name: "Connacht Rugby", country: "investec-connacht" },
-    state: "upcoming",
+    score: { home: 19, away: 28 },
+    state: "final",
     startTime: "13:00",
   },
   {
@@ -370,7 +380,8 @@ export const matches2026Investec: MatchData[] = [
     venue: "Stade Chaban-Delmas, Bordeaux",
     home: { name: "Union Bordeaux Bègles", country: "investec-bordeaux-begles" },
     away: { name: "DHL Stormers", country: "investec-stormers" },
-    state: "upcoming",
+    score: { home: 31, away: 17 },
+    state: "final",
     startTime: "16:15",
   },
   {
@@ -385,7 +396,8 @@ export const matches2026Investec: MatchData[] = [
     venue: "Plenitude Arena, Nanterre",
     home: { name: "Racing 92", country: "investec-racing-92" },
     away: { name: "Gloucester Rugby", country: "investec-gloucester" },
-    state: "upcoming",
+    score: { home: 52, away: 24 },
+    state: "final",
     startTime: "18:30",
   },
 ];
