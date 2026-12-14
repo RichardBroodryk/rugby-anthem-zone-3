@@ -181,7 +181,7 @@ export const tournaments2026: TournamentMeta[] = [
     heroBadge: "EUROPEAN RUGBY",
     heroSubtitle: "EPCR Challenge Cup",
     route: "/tournaments/men/epcr-challenge-cup-2027",
-    currentRound: 1,
+    currentRound: 2,
   },
 
   {
@@ -196,7 +196,7 @@ export const tournaments2026: TournamentMeta[] = [
   heroBadge: "EUROPEAN RUGBY",
   heroSubtitle: "Investec Champions Cup",
   route: "/tournaments/men/champions-cup-2027",
-  currentRound: 1,
+  currentRound: 2,
 },
 
 {

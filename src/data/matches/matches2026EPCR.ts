@@ -175,7 +175,8 @@ export const matches2026EPCR: MatchData[] = [
     venue: "St Helen's, Swansea",
     home: { name: "Ospreys", country: "epcr-ospreys" },
     away: { name: "Harlequins", country: "epcr-harlequins" },
-    state: "upcoming",
+    score: { home: 18, away: 17 },
+    state: "final",
     startTime: "13:00",
   },
   {
@@ -190,7 +191,8 @@ export const matches2026EPCR: MatchData[] = [
     venue: "Affidea Stadium, Belfast",
     home: { name: "Ulster Rugby", country: "epcr-ulster" },
     away: { name: "Aviron Bayonnais", country: "epcr-bayonne" },
-    state: "upcoming",
+    score: { home: 29, away: 14 },
+    state: "final",
     startTime: "13:00",
   },
   {
@@ -205,7 +207,8 @@ export const matches2026EPCR: MatchData[] = [
     venue: "Stadio Comunale di Monigo, Treviso",
     home: { name: "Benetton Rugby", country: "epcr-benetton" },
     away: { name: "LOU Rugby", country: "epcr-lou" },
-    state: "upcoming",
+    score: { home: 43, away: 19 },
+    state: "final",
     startTime: "18:30",
   },
   {
@@ -220,7 +223,8 @@ export const matches2026EPCR: MatchData[] = [
     venue: "Hollywoodbets Kings Park, Durban",
     home: { name: "Hollywoodbets Sharks", country: "epcr-sharks" },
     away: { name: "Scarlets", country: "epcr-scarlets" },
-    state: "upcoming",
+    score: { home: 48, away: 14 },
+    state: "final",
     startTime: "19:30",
   },
   {
@@ -235,7 +239,8 @@ export const matches2026EPCR: MatchData[] = [
     venue: "Stade Félix Mayol, Toulon",
     home: { name: "RC Toulon", country: "epcr-toulon" },
     away: { name: "Black Lion", country: "epcr-black-lion" },
-    state: "upcoming",
+    score: { home: 33, away: 15 },
+    state: "final",
     startTime: "21:00",
   },
   {
@@ -250,7 +255,8 @@ export const matches2026EPCR: MatchData[] = [
     venue: "Kingston Park, Newcastle",
     home: { name: "Newcastle Red Bulls", country: "epcr-newcastle" },
     away: { name: "Castres Olympique", country: "epcr-castres" },
-    state: "upcoming",
+    score: { home: 52, away: 38 },
+    state: "final",
     startTime: "20:00",
   },
   {
@@ -265,7 +271,8 @@ export const matches2026EPCR: MatchData[] = [
     venue: "Stade de la Rabine, Vannes",
     home: { name: "RC Vannes", country: "epcr-vannes" },
     away: { name: "Edinburgh Rugby", country: "epcr-edinburgh" },
-    state: "upcoming",
+    score: { home: 22, away: 20 },
+    state: "final",
     startTime: "14:00",
   },
   {
@@ -280,7 +287,8 @@ export const matches2026EPCR: MatchData[] = [
     venue: "St Helen's, Swansea",
     home: { name: "Toyota Cheetahs", country: "epcr-cheetahs" },
     away: { name: "Dragons RFC", country: "epcr-dragons" },
-    state: "upcoming",
+    score: { home: 26, away: 29 },
+    state: "final",
     startTime: "13:00",
   },
   {
@@ -295,7 +303,8 @@ export const matches2026EPCR: MatchData[] = [
     venue: "Stade Aimé Giral, Perpignan",
     home: { name: "USAP", country: "epcr-usap" },
     away: { name: "Zebre Parma", country: "epcr-zebre" },
-    state: "upcoming",
+    score: { home: 54, away: 19 },
+    state: "final",
     startTime: "16:15",
   },
 ];
