@@ -153,7 +153,7 @@ export const tournaments2026: TournamentMeta[] = [
     status: "active",
     matchKey: "United Rugby Championship 2026/27",
     route: "/tournaments/men/urc-2027",
-    currentRound: 1,
+    currentRound: 8,
   },
 
     {
@@ -166,7 +166,7 @@ export const tournaments2026: TournamentMeta[] = [
     status: "active",
     matchKey: "Gallagher PREM 2026/27",
     route: "/tournaments/men/premiership-2027",
-    currentRound: 1,
+    currentRound: 8,
   },
 
     {
